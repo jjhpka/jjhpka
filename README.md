@@ -21,4 +21,9 @@
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
+---
 
+## Projects
+
+- **[millychat](https://millychat.com/home)** — One AI workspace for every model.
+  Chat, tools, agents, files and artifacts in one place.
